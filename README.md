@@ -8,15 +8,15 @@
 
 ## 👨‍💻 About Me
 
-- 🔭 Currently working on **YOUR_PROJECT**
-- 🌱 Currently learning **WHAT_YOU_LEARN**
-- 💬 Ask me about **YOUR_TOPICS**
-- ⚡ Fun fact: **SOMETHING_FUN**
+- 🔭 Currently working on LUNE CODE
+- 🌱 Currently learning WEB DEVELOPMENT,PROBLEM SOLVING
+- 💬 Ask me about DEVELOPMENT TOPIC
+- ⚡ Fun fact: I am too much lazy
 
 ## 🛠️ Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=java,js,ts,python,react,nodejs,html,css,mysql,sqlite,git,github,vscode,idea&perline=7" alt="tech stack" />
+  <img src="https://skillicons.dev/icons?i=java,js,react,nodejs,html,css,mongodb,git,github,c++,vscode,idea&perline=7" alt="tech stack" />
 </div>
 
 ## 📊 GitHub Stats
@@ -41,8 +41,8 @@
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rahanuma-rashid-a7914a3b6/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rahanumarashid2026@gmail.com)
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=110&section=footer" alt="footer" />
 
