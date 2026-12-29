@@ -28,17 +28,36 @@
 
 ## 👨‍💻 About Me
 
-```yaml
-name: Rahanuma Rashid
-github: "@rahanuma-lamyea"
-role: Software Engineer & Learner
-currently_working_on: LUNE CODE
-currently_learning:
-  - Web Development
-  - Data Structures & Algorithms (Problem Solving)
-ask_me_about: Web Development & Programming
-fun_fact: "I am way too lazy — that's why I love automating things! 😄"
-```
+<div align="center">
+  <p>
+    Hey! I'm <b>Rahanuma Rashid</b> — a passionate <b>Software Engineer & Learner</b> who loves turning ideas into clean, functional web experiences and sharpening problem-solving skills every day. ✨
+  </p>
+
+  <br/>
+
+  <table>
+    <tr>
+      <td align="center" width="50%">
+        <h4>🔭 Currently Working On</h4>
+        <p><b>LUNE CODE</b></p>
+      </td>
+      <td align="center" width="50%">
+        <h4>🌱 Currently Learning</h4>
+        <p><b>Web Development</b> & <b>DSA / Problem Solving</b></p>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="50%">
+        <h4>💬 Ask Me About</h4>
+        <p><b>Web Development</b>, <b>C++</b> & <b>Programming</b></p>
+      </td>
+      <td align="center" width="50%">
+        <h4>⚡ Fun Fact</h4>
+        <p>I'm way too lazy — that's why I love automating things! 😄</p>
+      </td>
+    </tr>
+  </table>
+</div>
 
 <div align="center">
   <img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:0891b2,100:0d1117&height=3" alt="divider" />
@@ -63,8 +82,8 @@ fun_fact: "I am way too lazy — that's why I love automating things! 😄"
 <div align="center">
 
   <!-- Stats & Top Languages -->
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rahanuma-lamyea&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=67E8F9&icon_color=A78BFA" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahanuma-lamyea&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=67E8F9" alt="Top Languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=rahanuma-lamyea&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=67E8F9&icon_color=A78BFA" alt="GitHub Stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=rahanuma-lamyea&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=67E8F9" alt="Top Languages" />
 
   <br/>
 
